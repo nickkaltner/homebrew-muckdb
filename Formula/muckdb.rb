@@ -1,22 +1,22 @@
 class Muckdb < Formula
   desc "Live web view and history for your duckdb databases"
   homepage "https://github.com/nickkaltner/muckdb"
-  version "0.8.5"
+  version "0.8.9"
   license "MIT"
 
   depends_on "duckdb"
 
   on_macos do
     on_arm do
-      url "https://github.com/nickkaltner/muckdb/releases/download/v0.8.5/muckdb-0.8.5-aarch64-apple-darwin.tar.gz"
-      sha256 "08028801a9c60b4705e03e841e87a01a60d50eccd9625ea808a586f952d97e4f"
+      url "https://github.com/nickkaltner/muckdb/releases/download/v0.8.9/muckdb-0.8.9-aarch64-apple-darwin.tar.gz"
+      sha256 "416d24ba48048225a722ce7920ae98b51426d4cf94240ea75f116e90a7b94cd7"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/nickkaltner/muckdb/releases/download/v0.8.5/muckdb-0.8.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "689369068e2e73e6692e6c915802f44454a34fc99a964691dce9109ffb28d822"
+      url "https://github.com/nickkaltner/muckdb/releases/download/v0.8.9/muckdb-0.8.9-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "87b2dbe6f934d7a7b1c1dc5e7ef0ba7c5863c80e02cb0e2b327b2223d88014f2"
     end
   end
 
